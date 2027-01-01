@@ -1,5 +1,5 @@
 ---
-title: Feb 13&mdash;Operationalizing Transportation Justice
+title: Feb 11&mdash;Operationalizing Transportation Justice
 ---
 
 Required Materials

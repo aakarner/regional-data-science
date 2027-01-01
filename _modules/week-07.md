@@ -1,5 +1,5 @@
 ---
-title: Feb 27&mdash;Equity Analysis Basics (plus Title VI/EJ/Census data)
+title: Feb 25&mdash;Equity Analysis Basics (plus Title VI/EJ/Census data)
 ---
 
 Required Materials

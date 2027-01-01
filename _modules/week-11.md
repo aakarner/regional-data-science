@@ -1,5 +1,5 @@
 ---
-title: Mar 27&mdash;Spatiotemporal Accesibility Modeling
+title: Mar 25&mdash;Spatiotemporal Accessibility Modeling
 ---
 
 Required Materials  

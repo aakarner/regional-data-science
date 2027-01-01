@@ -1,5 +1,5 @@
 ---
-title: Feb 6&mdash;Python Review Workshop
+title: Feb 4&mdash;Python Review Workshop
 ---
 
 Required Materials

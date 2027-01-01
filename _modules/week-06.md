@@ -1,5 +1,5 @@
 ---
-title: Feb 20&mdash;Data Visualization, Mapping, Cartography
+title: Feb 18&mdash;Data Visualization, Mapping, Cartography
 ---
 
 These readings build upon our prior concepts and demonstrate high-quality data visualizations. We'll refer to them as we develop our own maps and figures in class.

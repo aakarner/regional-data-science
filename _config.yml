@@ -13,9 +13,9 @@
 # you will see them accessed via {{ site.title }}, {{ site.github_repo }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: CRP 384 (sp25)
+title: CRP 384 (sp27)
 tagline: Graduate Program in Community and Regional Planning, The University of Texas at Austin
-description: Course website for Dr. Karner's spring 2025 seminar.
+description: Course website for Dr. Karner's Spring 2027 seminar.
 author: Alex Karner, PhD
 baseurl: '/regional-data-science' # the subpath of your site, e.g. /blog
 url: 'https://aakarner.github.io' # the base hostname & protocol for your site, e.g. http://example.com
@@ -28,12 +28,13 @@ search_enabled: true
 heading_anchors: true
 permalink: pretty
 aux_links:
+  # Use the service homepages until the Spring 2027 course links are available.
   Canvas:
-    - 'https://utexas.instructure.com/courses/1410081'
+    - 'https://utexas.instructure.com/'
   Panopto:
-    - 'https://utexas.instructure.com/courses/1410081/external_tools/136247'
+    - 'https://utexas.hosted.panopto.com/'
   Perusall:
-    - 'https://app.perusall.com/courses/sp25-12-transportation-equity-anly-01469/_/dashboard'
+    - 'https://app.perusall.com/'
 footer_content:
 
 # Collections for website data
