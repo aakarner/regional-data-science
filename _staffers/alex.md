@@ -1,10 +1,11 @@
 ---
 name: Alex Karner
 role: Instructor
-email: alex dot karner at utexas
 website: https://alexkarner.com
 photo: Alex.jpg
 meta:
+  Preferred contact: Direct message (DM) on Microsoft Teams
+  Email: "[alex.karner@utexas.edu](mailto:alex.karner@utexas.edu)"
   Office Hours: Weds 1-3p or by appointment
 ---
 

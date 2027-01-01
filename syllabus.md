@@ -14,7 +14,7 @@ The University of Texas at Austin, Spring 2027
 This class will meet in person on Thursdays from 2 to 5 p.m. in Sutton Hall 3.126.
 {: #teaching-modality }
 
-**Instructor** — Alex Karner. The best way to reach me is by email at [alex.karner@utexas.edu](mailto:alex.karner@utexas.edu).
+**Instructor** — Alex Karner. The best way to reach me is by direct message (DM) on Microsoft Teams. You can also email me at [alex.karner@utexas.edu](mailto:alex.karner@utexas.edu).
 
 **Office hours** — Wednesdays from 1 to 3 p.m. or by appointment. [Schedule a meeting](https://calendar.google.com/appointments/schedules/AcZssZ3AKeJnQLNZ5Lj2Twn5C_Fd77sJfrjQceeRNheMlG0vFQ1CkID9lgB9P5lYwRjHwYukt9FL1eP-).
 
@@ -95,7 +95,7 @@ Students will also gain invaluable experience with data management and programmi
 ## Class attendance
 {: #attendance }
 
-I expect you to attend all class sessions, and I'll take attendance each week. If you need to miss a class or know you're going to be late, you must **check in with me by email beforehand**. If an emergency prevents you from doing so, please get in touch as soon as you can.
+I expect you to attend all class sessions, and I'll take attendance each week. If you need to miss a class or know you're going to be late, you must **check in with me beforehand**. A DM on Teams is best, but email is fine too. If an emergency prevents you from doing so, please get in touch as soon as you can.
 
 I consider your attendance when assigning your [participation grade](#participation), which counts for 20% of your course grade. Once I've calculated your letter grade, I apply the School of Architecture's separate penalty for unexcused absences.
 

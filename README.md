@@ -16,6 +16,8 @@ The University of Texas at Austin, Spring 2027
 
 **Instructor**: [Alex Karner](https://www.alexkarner.com)
 
+**Contact**: The best way to reach me is by direct message (DM) on Microsoft Teams. You can also email me at [alex.karner@utexas.edu](mailto:alex.karner@utexas.edu).
+
 **Meeting Time**: Th 2-5p
 
 **Location**: Sutton Hall 3.126
