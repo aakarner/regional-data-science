@@ -8,10 +8,4 @@ Required Materials
 * Martens, K. (2017). "Transport Justice." Routledge. Chapter 2: Fairness in traditional transportation planning.
 * Sheller, M. (2018). "Mobility justice: The politics of movement in an age of extremes." Verso. Chapter 1: What is mobility justice?
 
-Python Basics
-
-**Pre-class**{: .label .label-purple }
-: [Review Travis County Grocery Store Exercise](https://colab.research.google.com/drive/1LekNDagbs-jXQ5O84JxBPY52EriXiVCF?usp=sharing)
-
-**In-class**{: .label .label-red }
-: [Python Data Types Exercise](https://colab.research.google.com/drive/1pgnGR9A5NRH_NjoOW8H4_KLTQBEgLcvV?usp=sharing)
+What would each of these authors want to know before deciding whether a change in bus service was just? Where would they disagree?

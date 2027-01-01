@@ -34,7 +34,9 @@ Transportation equity means different things to different people. Over the past 
 
 In this course, we will engage with these emerging questions and debates while honing our skills in data science and quantitative reasoning. I've been working in the areas of transportation equity and justice analysis for over 10 years and I have the overwhelming sense that our methods have stagnated, not because of a lack of sophisticated data or methods but because academics and practitioners generally don't use advances in theory to inform their methods and analyses. In our course, we will begin to rectify this problem. 
 
-The course will operate as an applied research seminar, blending in-class discussion, written reflections, GIS lab work, fieldwork, and guest speakers. I do not plan to offer traditional lectures very much, although I will elaborate on key concepts during our discussion time. 
+The course will operate as an applied research seminar, blending in-class discussion, written reflections, policy analysis, GIS lab work, and guest speakers. I do not plan to offer traditional lectures very much, although I will elaborate on key concepts during our discussion time.
+
+Plan on spending **6–8 hours a week outside of class** on this course. For the first few weeks, most of that time will go to reading and preparing for our discussions. As the semester progresses, we'll do less reading and you'll spend more of that time reviewing the decisions local agencies have made since 2022, writing and debugging code, and putting together our report.
 
 # Learning objectives
 
@@ -53,7 +55,7 @@ We will engage with the emerging literature on mobility justice and place it wit
 
 ## GIS/GIScience
 
-In addition to covering the transportation and mobility justice literature, we will learn contemporary analytical methods for evaluating integrated transportation and land use systems using the programming language Python. Specifically, we will: 
+In addition to covering the transportation and mobility justice literature, we will learn contemporary analytical methods for evaluating integrated transportation and land use systems using the programming language R. We'll use RStudio to write, run, and debug our code. Specifically, we will:
 
 1. apply GIScience methods and data to address accessibility and equity challenges,
 2. use specific pieces of software, tools, and data and 
@@ -73,10 +75,11 @@ Social equity, fairness, and justice are transportation planning goals embedded 
 
 Students will gain proficiency in contemporary software, tools, and data to assess accessibility and equity in transportation systems including:
 
-* Python to calculate service areas, travel times, and routes and conduct equity analysis.
+* R and RStudio to calculate service areas, travel times, and routes and conduct equity analysis.
+* R packages including `dplyr` for data wrangling, `sf` for spatial analysis, and `ggplot2` for maps and figures.
 * OpenStreetMap as a source of free, readily accessible data with which to build routable networks.
 * General Transit Feed Specification (GTFS) data to represent transit networks and travel times by public transit within a GIS-T framework.
-* The US Census Bureau and tidycensus as valuable sources of demographic, employment, and transportation information.
+* The US Census Bureau and the R package `tidycensus` as valuable sources of demographic, employment, and transportation information.
 * Other software, tools, and data according to student interest.
 * General programming and GIS best practices.
 
@@ -125,7 +128,7 @@ Read the assigned material carefully before class and bring it with you. You'll 
 
 ## Use of laptops, phones, and other devices
 
-Please bring a laptop to class for the Python exercises. We'll be using [Google Colab](https://colab.research.google.com/), so you'll need an internet connection and a web browser. If you anticipate any difficulties accessing a laptop, please let me know.
+Please bring a laptop to class for the R exercises. Before our first lab on **March 4**, follow these [instructions for installing R and RStudio]({{ '/sources/' | relative_url }}). If you anticipate any difficulties accessing a laptop or installing the software, please let me know.
 
 I expect you to be present and engaged during class time. Please turn all cell phones to silent (not vibrate) during class time. To avoid distraction and for the benefit of your fellow students, please refrain from using any electronic devices for non-class material during class time. Research has demonstrated that your knowledge retention will be maximized if you take notes by hand.
 
@@ -147,7 +150,7 @@ Students who violate University policy on academic integrity are subject to disc
 ## Generative artificial intelligence (AI)
 {: #generative-artificial-intelligence }
 
-Understanding how and when to use generative AI tools (such as ChatGPT or Claude) is quickly emerging as an important skill for future professionals. That said, if you're just getting started with Python, there's a lot to be learned from trying to figure out why a particular piece of code isn't working. I want you to have that experience. Similarly, when we get together on Thursday afternoons, I'm interested in hearing what *you* thought about the readings.
+Understanding how and when to use generative AI tools (such as ChatGPT or Claude) is quickly emerging as an important skill for future professionals. That said, if you're just getting started with R, there's a lot to be learned from trying to figure out why a particular piece of code isn't working. I want you to have that experience. Similarly, when we get together on Thursday afternoons, I'm interested in hearing what *you* thought about the readings.
 
 Under [Chapter 11 of UT's Institutional Rules](https://catalog.utexas.edu/general-information/appendices/appendix-c/student-conduct-and-academic-integrity/), students are responsible for upholding academic integrity and the University's honor code. Everyone in the university community is accountable for the work they produce, including any output from AI tools.
 
@@ -157,14 +160,13 @@ Under [Chapter 11 of UT's Institutional Rules](https://catalog.utexas.edu/genera
 >
 > - …shall be permitted on a limited basis. You will be informed as to the aspects of the assignments for which AI may be utilized and how it may be utilized. You are also welcome to seek my prior-approval to use generative AI on any assignment. In either instance, generative AI should be used with caution and proper citation, as the use of generative AI must be properly attributed. Using generative AI tools without authorization or failing to cite generative AI use according to the citation policy in this course, even where permitted, may constitute a violation of UT Austin’s Institutional Rules on academic integrity and may be referred to student conduct for resolution.
 
-### The Switch
-{: #ai-switch }
+**Until our first class after spring break**, you may not use generative AI for any aspect of this course. That includes the R exercises on March 4 and 11, even though they're ungraded. Please turn off any generative AI features in RStudio or other software that suggest or write code for you.
 
-For the first part of the semester, you may not use generative AI for any aspect of this class. This includes doing the readings, preparing for and participating in our discussions, completing in-class writing and reflections, and working through the Python exercises (including the ungraded ones). Please turn off any generative AI features that suggest or write code for you.
+**Starting in class on Thursday, March 25**, you may use generative AI only to help you write and debug R code. Say you start with 500 bus stops and end up with 525 rows after a spatial join. You could ask for help writing the code to identify which stops show up more than once. I want *you* to figure out why that happened and what, if anything, to do about it.
 
-You can ask me about any assignment, but I won't approve any use of AI until I announce the Switch in writing. Even then, you may use it **only for the specific coding tasks I identify in writing**. You'll continue to do the readings, prepare for your discussion roles, participate in class discussions, and complete all writing and reflections without AI.
+Throughout the semester, you'll do the readings, prepare for and participate in our discussions, make analytical decisions, interpret your results, and do all of your writing and reflections without AI.
 
-Each time you use AI for one of these coding tasks, include a Markdown cell in your notebook telling me which tool you used, what you asked it, what you did with its suggestion and how you verified that the code worked. If you're submitting something other than a notebook, include this information with your submission. Please use APA format for citations.
+Each time you use AI, tell me which tool you used, what you asked it, what you did with its suggestion and how you verified that the code worked. Include this information in the text of your Quarto document, in comments in your R script, or in a note with your submission. Please use APA format for citations.
 
 Please respect intellectual property rights and keep classmates' work, personal information and nonpublic research data out of AI tools. See [UT's guidance on using generative AI](https://security.utexas.edu/ai-tools).
 
@@ -212,7 +214,7 @@ These resources offer tips for developing discussion questions.
 
 ## Labs
 
-Because there is no formal lab time scheduled for the course, portions of some class periods will be run as traditional lab sessions where students will have an opportunity to work on an applied problem using Python and related software. Labs will provide hands-on experience with the software, data, and methods that are the core of the course. There will be no graded lab submissions; you will complete them for your own edification and to help with completing the assignments. The lab materials will be cumulative, so if you must miss one due to absence, I strongly suggest that you quickly make it up.
+Because there is no formal lab time scheduled for the course, portions of some class periods will be run as traditional lab sessions where students will have an opportunity to work on an applied problem using R and RStudio. We'll use Quarto to keep our code, figures, and explanations together in one document. Labs will provide hands-on experience with the software, data, and methods that are the core of the course. There will be no graded lab submissions. You'll complete the labs for your own edification and to help with the assignments. The lab materials will be cumulative, so if you must miss one due to absence, I strongly suggest that you quickly make it up.
 
 ## Final project
 

@@ -1,5 +1,5 @@
 ---
-title: Mar 4&mdash;Transportation Insecurity and Related Methods
+title: Mar 4&mdash;Introduction to R and Contemporary Data Science
 ---
 
 Required materials
@@ -9,5 +9,8 @@ Required materials
 * Reese, A. (2019). "Black Food Geographies: Race, Self-Reliance, and Food Access in Washington, DC." Univeristy of North Carolina Press: Chapel Hill. NC. Chapter 2.
 
 **Pre-class**{: .label .label-purple }
-: [Complete areal interpolation exercise](https://colab.research.google.com/drive/13Eyx2aXKrnfgb46S_czdFmUH99xSNLkt?usp=sharing)
-: [Class slides with areal interpolation instructions at the end](https://utexas.instructure.com/courses/1410081/files/folder/slides?preview=83396503)
+: [Install R and RStudio and try the short example]({{ '/sources/' | relative_url }}). Bring your laptop. There's nothing to turn in.
+: We'll do both of our R labs before spring break without generative AI. Please turn off any AI coding assistants in RStudio.
+
+**In-class**{: .label .label-red }
+: We'll open a Quarto document in RStudio, read in a small part of a CapMetro schedule, and plot departures from one stop. Pick two departures and check the time between them by hand. What can the schedule tell us about the trip? What can't it tell us?

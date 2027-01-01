@@ -2,7 +2,7 @@
 title: Jan 28&mdash;Accessibility Analysis and Data Science Methods in the Transportation Literature
 ---
 
-These readings cover examples of academic work that have used some type of split-apply-combine methods. In our discussion, we'll unpack the methods used in some detail and then apply them in Python. 
+These readings give us a few examples of the split-apply-combine approach. How did the authors divide up their data? What did they calculate for each group? How did they put the results back together? We'll come back to these examples when we start working in R.
 
 Required Materials
 
@@ -10,10 +10,4 @@ Required Materials
 * [Grengs, J. (2015). "Nonwork accessibility as a social indicator." International Journal of Sustainable Transportation 9(1):1-14.](http://dx.doi.org/10.1080/15568318.2012.719582)
 * [Karner, A., D. Rowangould. (2021). "Access to Secure Ballot Drop-off Locations in Texas." Findings.](https://findingspress.org/article/24080-access-to-secure-ballot-drop-off-locations-in-texas)
 
-Split-Apply-Combine 1
-
-**Pre-class**{: .label .label-purple }
-: [Chipotle Data Wrangling](https://colab.research.google.com/drive/1vynAbrIvXJgGMEjVkZ8-9Mp_5oOCeFhQ?usp=sharing)
-
-**In-class**{: .label .label-red }
-: [Data Wrangling&mdash;Texas Transit Access](https://colab.research.google.com/drive/1OqzfEzKYrRg1izM9q8Tg-BQTU_wyvayV?usp=sharing)
+Pick one of the studies. How would you group the data differently? What might you learn that you couldn't tell from the published results?

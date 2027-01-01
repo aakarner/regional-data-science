@@ -1,15 +1,7 @@
 ---
-title: Feb 4&mdash;Python Review Workshop
+title: Feb 4&mdash;Policing, Public Safety and Black Mobility
 ---
 
-Required Materials
-* Chapters 1-3 from [Data Science: A First Introduction with Python](https://python.datasciencebook.ca/intro.html)
+Revisit [our 2022 recommendation on alternatives to policing, p. 38](https://www.dropbox.com/scl/fi/klm520aoqnulc3j35rw17/ATX-Transit-Report-FINAL.pdf?rlkey=3pvpxpwcumpdkb292syortb2j&dl=0#page=36). What would we need to know to decide whether Black riders are safer on CapMetro today?
 
-**Pre-class**{: .label .label-purple }
-: Review all prior Python assignments
-
-**In-class**{: .label .label-red }
-: [Python Data Science Workshop](#)
-: [2023 U.S. Counties Shapefile](https://drive.google.com/file/d/11eA1Bp1MqdzOTq_7z49DNLt26J9_8Au4/view?usp=share_link)
-: [2023 ACS five-year data on automobile ownership (Table B08201)](https://drive.google.com/file/d/1BbPhi-4DnIz4ouj3vsDl7krBEVOmwTOg/view?usp=share_link)
-: [Data dictionary for the above ACS table](https://drive.google.com/file/d/1r4c1x_SVLxlMFdBgnPEVY6NpRypSwG2j/view?usp=share_link)
+Suppose reports of harassment on the bus fell by half. How would we figure out whether riders experienced less harassment or were less likely to report it?
