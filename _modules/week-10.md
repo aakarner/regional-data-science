@@ -1,5 +1,5 @@
 ---
-title: Mar 18&mdash;Spring Break
+title: Mar 18&mdash;Spring break
 ---
 
-**No class--spring break.**
+**No class or group deadline.**

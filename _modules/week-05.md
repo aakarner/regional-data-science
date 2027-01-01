@@ -1,10 +1,13 @@
 ---
-title: Feb 11&mdash;Operationalizing Transportation Justice
+title: Feb 11&mdash;Automobility, economic opportunity and debt
 ---
 
-Required Materials
+**Required reading** · About 7 hours
 
-* [Karner, A., R.H.M. Pereira, S. Farber. (2024). "Advances and Pitfalls in Measuring Transportation Equity." Transportation.](https://link.springer.com/article/10.1007/s11116-023-10460-7)
-* [Martens,  K., M. Singer, A.L. Cohen-Zada. (2022). "Equity in Accessibility: Moving From Disparity to Insufficiency Analyses." Journal of the American Planning Association 88(4): 479-494.](https://www.tandfonline.com/doi/full/10.1080/01944363.2021.2016476)
+* Julie Livingston and Andrew Ross, *Cars and Jails*, authors' note through chapter 3.
+* Evelyn Blumenberg and Gregory Pierce (2016), [“A Driving Factor in Moving to Opportunity.”](https://accessmagazine.org/spring-2016/a-driving-factor-in-moving-to-opportunity/) Read pp. 13–19.
+* Butler, Wander, Brozen, and Blumenberg (2026), [“Transportation Challenges of Low-Income Households with Children: A Case Study in South Los Angeles.”](https://journals.sagepub.com/doi/10.1177/0739456X261420396) Read Findings through Conclusion.
 
-Suppose average access to jobs went up in Austin. Could more people still have trouble getting to work? How would you use a cumulative accessibility distribution curve to answer that question?
+Your first shift is Monday. You have to drop a child off before work and the bus won't get you there on time. Should the region help you buy a car? Six months later it needs a transmission and you're behind on the payments. Who's on the hook?
+
+What did Moving to Opportunity randomize? What can the South LA interviews add? We'll look at [UCLA's brief on auto debt](https://its.ucla.edu/publication/debt-burden-auto-loans/) together in class.

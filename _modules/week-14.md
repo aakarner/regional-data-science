@@ -1,9 +1,7 @@
 ---
-title: Apr 15&mdash;Safety and Policing
+title: Apr 15&mdash;Integrating findings, reproducibility and collaborative writing
 ---
 
-Required Materials
+**Bring one full draft of our class report and the R scripts that produced the results.** We'll trade scripts, try to reproduce another group's result, and flag the claim we have the least confidence in. Where do our findings conflict?
 
-* Barajas, J. M. (2021). "Biking where Black: Connecting transportation planning and infrastructure to disproportionate policing." Transportation Research Part D: Transport and Environment 99: 103027.
-* Butler, T. (2017). "Can Vision Zero Work in a Racist Society?" Vision Zero Cities Journal Vol. 17.
-* Lubitow, A., M. J. Abelson and E. Carpenter (2020). "Transforming mobility justice: Gendered harassment and violence on transit." Journal of Transport Geography 82.
+We'll write the conclusion together. Would we still spend the $10 million the way we proposed in February? We'll revise the report and rehearse our briefing.

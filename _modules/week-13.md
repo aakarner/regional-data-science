@@ -1,9 +1,10 @@
 ---
-title: Apr 8&mdash;The Poverty of the Carless
+title: Apr 8&mdash;Evaluating transportation policies through a mobility justice lens
 ---
 
-Required Materials
+**Required reading** · Read [CapMetro's summary of its fare equity analysis](https://www.capmetro.org/docs/default-source/about-capital-metro-docs/capmetro-strategic-plan-2030-fy2026-annual-progress-report.pdf#page=24) in the *Strategic Plan 2030: FY2026 Annual Progress Report* (Action 4.4, p. 24). Would we reach the same conclusion if we started with the problems riders described in 2022?
 
-* Blumenberg, E. and M. Manville. (2004). "Beyond the Spatial Mismatch: Welfare Recipients and Transportation Policy." Journal of Planning Literature. 19(2): 182-205.
-* Klein, N., M. Tran, and S. Riley. (2020). "'Desperately Need a Car': Analyzing crowdfunding campaigns for car purchases and repairs on Gofundme.com." Travel Behavior and Society. 21: 247-256.
-* Livingston, J. and A. Ross. (2022). "Cars and Jails: Freedom Dreams, Debt and Carcerality." OR Books: New York. Chapters 4 and 5.
+**In-class**{: .label .label-red }
+: For your group's policy, compare the agency's measure of success with one you can defend using a passage from one of the books. Test both in R. How does your choice of measure affect your conclusion?
+
+Each group will draft a figure, a finding, and a recommendation for our report. Use the passage you picked to explain one choice you made in the analysis.

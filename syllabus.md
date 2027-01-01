@@ -121,10 +121,10 @@ For current [class absence notification requests](https://studentexperience.utex
 
 ## Readings
 
-There is no assigned textbook for this course. All readings are available either on [Canvas]({{ site.aux_links.Canvas | first }}) (select CRP 384 on your dashboard) or are linked to from the [course calendar]({{ '/calendar/' | relative_url }}). The number of readings varies depending on how much data work we're doing that week.
+We'll read Charles T. Brown's [*Arrested Mobility*](https://press.princeton.edu/books/paperback/9781642833515/arrested-mobility) and Julie Livingston and Andrew Ross's [*Cars and Jails*](https://orbooks.com/catalog/cars-and-jails/) in full, along with selections from Mimi Sheller's [*Mobility Justice*](https://www.versobooks.com/products/753-mobility-justice) and Karel Martens's [*Transport Justice*](https://www.routledge.com/Transport-Justice-Designing-fair-transportation-systems/Martens/p/book/9781315746852). The book links go to the publishers. See the [course calendar]({{ '/calendar/' | relative_url }}) for the chapters, page numbers, and other readings for each week. For materials on [Canvas]({{ site.aux_links.Canvas | first }}), select CRP 384 on your dashboard.
 {: #required-links }
 
-Read the assigned material carefully before class and bring it with you. You'll use it for [in-class writing and reflections](#in-class-writing-and-reflections) and discussion. There's no reading response to submit in advance. If you've signed up for a [discussion role](#discussion-roles), keep it in mind as you read.
+Read the assigned material carefully before class and bring a print or accessible digital copy with you. You'll use it for [in-class writing and reflections](#in-class-writing-and-reflections) and discussion. There's no reading response to submit in advance. If you've signed up for a [discussion role](#discussion-roles), keep it in mind as you read.
 
 ## Use of laptops, phones, and other devices
 
@@ -218,7 +218,7 @@ Because there is no formal lab time scheduled for the course, portions of some c
 
 ## Final project
 
-You'll present the results of your final project in class on **Thursday, April 22**. Details forthcoming.
+We'll write one report as a class, picking up where the [2022 *ATX Transit Report*](https://www.dropbox.com/scl/fi/klm520aoqnulc3j35rw17/ATX-Transit-Report-FINAL.pdf?rlkey=3pvpxpwcumpdkb292syortb2j&dl=0) left off. We'll review what became of its ten recommendations and use two or three analyses of our own to ask how well the region's transportation policies address riders' needs. We'll work through a full draft together on **April 15** and present our findings and recommendations on **Thursday, April 22**.
 
 ## Policy on late work
 
@@ -327,11 +327,11 @@ The following recommendations regarding emergency evacuation are from the [Offic
 
 # Course outline
 
-Please see the [course calendar]({{ '/calendar/' | relative_url }}) for the readings and other materials associated with each class period.
+Select a topic below to see that week's readings and activities on the [course calendar]({{ '/calendar/' | relative_url }}).
 
 | Thursday | Topic |
 |:---------|:------|
 {% for module in site.modules -%}
 {% assign parts = module.title | split: '&mdash;' -%}
-| {{ parts | first }} | {{ parts | last }} |
+| {{ parts | first }} | [{{ parts | last }}]({{ '/calendar/' | relative_url }}#{{ module.title | slugify }}) |
 {% endfor %}

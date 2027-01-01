@@ -1,13 +1,11 @@
 ---
-title: Jan 28&mdash;Accessibility Analysis and Data Science Methods in the Transportation Literature
+title: Jan 28&mdash;Defining sufficient accessibility
 ---
 
-These readings give us a few examples of the split-apply-combine approach. How did the authors divide up their data? What did they calculate for each group? How did they put the results back together? We'll come back to these examples when we start working in R.
+**Required reading** · 99 pages, about 7½ hours
 
-Required Materials
+* Charles T. Brown, *Arrested Mobility*, introduction and chapters 1–2 (pp. 1–54).
+* Mimi Sheller, *Mobility Justice*, chapter 3 (pp. 68–94).
+* Karel Martens, *Transport Justice*, chapter 2 (pp. 17–34).
 
-* [NCHRP Research Report 1000. (2022). "Accessibility Measures in Practice: A Guide for Transportation Agencies." Chapter 1 and Section 2.1.](https://nap.nationalacademies.org/catalog/26793/accessibility-measures-in-practice-a-guide-for-transportation-agencies)
-* [Grengs, J. (2015). "Nonwork accessibility as a social indicator." International Journal of Sustainable Transportation 9(1):1-14.](http://dx.doi.org/10.1080/15568318.2012.719582)
-* [Karner, A., D. Rowangould. (2021). "Access to Secure Ballot Drop-off Locations in Texas." Findings.](https://findingspress.org/article/24080-access-to-secure-ballot-drop-off-locations-in-texas)
-
-Pick one of the studies. How would you group the data differently? What might you learn that you couldn't tell from the published results?
+Think back to the [trip from North Lamar](https://www.dropbox.com/scl/fi/klm520aoqnulc3j35rw17/ATX-Transit-Report-FINAL.pdf?rlkey=3pvpxpwcumpdkb292syortb2j&dl=0#page=16). How long is it reasonable to wait for a bus? Whose idea of a reasonable wait should we use? What would each author want us to know about the riders, where they were headed, and what else they needed to do that day?
