@@ -38,7 +38,7 @@ The course will operate as an applied research seminar, blending in-class discus
 
 # Learning objectives
 
-Upon completing this course, students will have acquired new skills (and solidified existing ones) through in-class discussion and debate, applied data science exercises, reading responses, and a synthetic final project.
+Through in-class writing and discussion, applied data science exercises, and a final project, you'll learn to connect ideas about transportation justice to the choices you make as an analyst.
 
 Specifically, the course has several broad categories of learning objectives. These include those related to defining, applying, and critically engaging with key equity and justice theories and concepts as well as others that are focused more on geographic information systems (GIS) and GIScience data and methods. 
 
@@ -118,8 +118,10 @@ For current [class absence notification requests](https://studentexperience.utex
 
 ## Readings
 
-There is no assigned textbook for this course. All readings are available either on [Canvas]({{ site.aux_links.Canvas | first }}) (select CRP 384 on your dashboard) or are linked to from the [course calendar]({{ '/calendar/' | relative_url }}). I have chosen the readings carefully. Their number varies by week, depending on whether we are focusing on discussion or will be getting into more data work. Carefully reading the assigned material before class is vitally important. (See further information in the assessments section below.)
+There is no assigned textbook for this course. All readings are available either on [Canvas]({{ site.aux_links.Canvas | first }}) (select CRP 384 on your dashboard) or are linked to from the [course calendar]({{ '/calendar/' | relative_url }}). The number of readings varies depending on how much data work we're doing that week.
 {: #required-links }
+
+Read the assigned material carefully before class and bring it with you. You'll use it for [in-class writing and reflections](#in-class-writing-and-reflections) and discussion. There's no reading response to submit in advance. If you've signed up for a [discussion role](#discussion-roles), keep it in mind as you read.
 
 ## Use of laptops, phones, and other devices
 
@@ -158,9 +160,9 @@ Under [Chapter 11 of UT's Institutional Rules](https://catalog.utexas.edu/genera
 ### The Switch
 {: #ai-switch }
 
-For the first part of the semester, you may not use generative AI for any aspect of this class. This includes doing the readings, annotating them in Perusall, preparing for and participating in our discussions, and working through the Python exercises (including the ungraded ones). Please turn off any generative AI features that suggest or write code for you.
+For the first part of the semester, you may not use generative AI for any aspect of this class. This includes doing the readings, preparing for and participating in our discussions, completing in-class writing and reflections, and working through the Python exercises (including the ungraded ones). Please turn off any generative AI features that suggest or write code for you.
 
-You can ask me about any assignment, but I won't approve any use of AI until I announce the Switch in writing. Even then, you may use it **only for the specific coding tasks I identify in writing**. You'll continue to do the readings, Perusall annotations, class discussions and written portions of assignments without AI.
+You can ask me about any assignment, but I won't approve any use of AI until I announce the Switch in writing. Even then, you may use it **only for the specific coding tasks I identify in writing**. You'll continue to do the readings, prepare for your discussion roles, participate in class discussions, and complete all writing and reflections without AI.
 
 Each time you use AI for one of these coding tasks, include a Markdown cell in your notebook telling me which tool you used, what you asked it, what you did with its suggestion and how you verified that the code worked. If you're submitting something other than a notebook, include this information with your submission. Please use APA format for citations.
 
@@ -168,40 +170,45 @@ Please respect intellectual property rights and keep classmates' work, personal 
 
 # Assessments
 
-The student assessments for this course will involve a mix of in-class participation, formal presentations, written reading responses, and a final project presentation and report. Some of these will be completed in groups, but unless explicitly identified as group work, all work is to be completed by you alone. I'll use your reading responses and our in-class discussions to assess how well you can articulate and compare different ideas about transportation equity and justice. In your final project, you'll apply the data science methods we've been working with in class and consider the implications of your analytical choices.
+I'll use your in-class writing, participation, and discussion roles to assess how well you can explain, compare, and critique different ideas about transportation equity and justice. In your final project presentation and report, you'll apply the data science methods we've been working with in class and consider the implications of your analytical choices. Unless I identify an assignment as group work, complete it on your own.
 
 There will be no final exam in this course. For your other classes, see [UT Austin's Spring 2027 Final Exam Schedule](https://registrar.utexas.edu/schedules/272/finals).
 
+## In-class writing and reflections
+
+At the beginning of class, I'll give everyone a prompt about the readings. You'll write a short response on your own. You can consult the readings and your own notes. For example, I might ask, *Can a transit investment narrow the gap in accessibility between two groups and still make the transportation system less just?* Draw on a specific passage, example, or figure from the readings to explain your reasoning.
+
+Occasionally, I'll ask you to write a brief individual reflection at the end of our discussion. I might ask you to revisit your opening response in light of something a classmate said. What did their argument help you see? Where do you still disagree, and why?
+
+You'll turn in both kinds of writing in class. I'll look for specific connections to the readings or our discussion and a clear explanation of how you arrived at your position.
+
 ## Participation
 
-I encourage active and constructive participation from students during class time. Since you are all graduate students with interests in transportation planning, GIS, and justice, I expect that you will have strong opinions about which data and methods should be used to best address transportation planning challenges and how we should understand contemporary transportation justice challenges. Our readings will also provide fodder for discussion. 
+After the opening exercise, you'll usually compare responses in small groups. Identify a point of agreement, a disagreement, and a question you'd like the class to take up. We'll use those questions to guide our discussion of key concepts and passages before we debate the authors' arguments and apply them to planning decisions.
 
-Please share your opinions during class while being respectful of other students’ opinions and time. We will sometimes have structured in-class participation activities involving small group discussions combined with reporting back to the larger class. Students are expected to be active and engaged during these times. These activities are designed to provide students who are less comfortable speaking in a large group the opportunity to be heard and to solidify key learning objectives through deeper student engagement.
+On methods weeks, we'll do a **methodological autopsy**. We'll work backward from a paper's findings to the decisions the authors made about what to measure, whose experiences to include, and how to compare groups. Then we'll ask how a different choice might change the conclusions. For example, would the same neighborhoods benefit most from a transit investment if we changed the travel time threshold?
+
+When we have a guest speaker, we'll draw on questions we haven't resolved to guide our conversation with them.
+
+I expect everyone to contribute each week, including when you don't have a discussion role. Listen closely, ask follow-up questions, and make room for others to speak. If you're more comfortable speaking in a small group, that's a good place to try out an idea or help a classmate work through a difficult passage.
 
 ## Discussion roles
 
-To facilitate our discussion of the various course readings, all students will take on structured discussion roles during each class period. You will sign up for four slots throughout the course of the semester. Each class will have five or six students taking on the following roles:
+You'll sign up in advance to take on a discussion role **four times** over the semester. As you read, think about how you'll get your classmates involved. Feel free to flag passages or jot down questions for yourself. You don't need to prepare slides or submit anything ahead of time for your role.
 
-* **Concept Definer:** Come to class with two key concepts from the reading identified and definitions written out that you can read to us.
-* **Passage Keeper:** Come to class with two passages in the reading identified for further discussion and will be prepared to summarize them in plain language to the class.
-* **Comment Identifier:** Come to class with 2 exceptional and thought-provoking Perusall comments identified that we should further discuss. Feel free to respond to these comments on Perusall before class and let us know what you want to discuss.
-* **Reporter:** Write down the major themes discussed in class. At the beginning of the following class, you will give the class a 5-minute summary of what we discussed last time.
-* **Wildcard:** Bring in something creative to liven up our discussion. Connections of our reading to art, fiction, popular culture, policy, etc. are encouraged (as are cakes, cookies, etc).
-* **Passage Keeper 2** (as needed).
+* **Concept Definer** — Choose two key concepts. Ask classmates how they'd define them, then compare their interpretations with how the authors use the terms. Why do the differences matter?
+* **Passage Keeper** — Choose two passages worth reading together. Help us find them and invite classmates to interpret them before sharing your own reading. On methods weeks, you can use a figure or table in place of a passage.
+* **Skeptic** — Identify an argument, assumption, or analytical choice that deserves closer scrutiny. Explain your concern and invite classmates to defend or challenge the authors' approach.
+* **Connector** — Compare one of this week's readings with another reading from the course. Show us where the authors agree or diverge and ask what difference that makes for a planning decision.
+* **Wildcard** — Bring in a map, news story, photograph, work of art, or activity that helps us see the readings differently. Give the class a question to explore together.
+* **Reporter** — Keep track of the main arguments, disagreements, and unresolved questions, including those that come up with a guest speaker. Open our next class with a brief synthesis and a question worth revisiting.
 
-Prior to class on Thursday, you will post material related to your discussion role to our shared Google Slides deck.
+I'll assess how well you prepared for your role, how closely you engaged with the material, and how you helped classmates develop or reconsider their ideas.
 
-## Perusall reading responses
-
-You will complete short reading assignments prior to class using [Perusall]({{ site.aux_links.Perusall | first }}). Perusall is a "social e-reader." Each week, I'll load your readings and sometimes other media into a Perusall assignment. You'll log in and create annotations in each document. These annotations can address things that you agree or disagree with, questions you have about the material, or responses to the annotations created by your classmates.
-
-The Perusall assignment is in lieu of a more typical reading response, so I expect that each week you'll create at least 2-3 annotations per piece. Here's a short video on [Perusall basics](https://www.youtube.com/watch?v=O1mW_TXtd-c&ab_channel=MaggieGover).
-
-You might find these tips for formulating good discussion questions helpful:
+These resources offer tips for developing discussion questions.
 
 * [How to Write Discussion Questions That Actually Spark Discussions](https://www.eduflow.com/blog/how-to-write-discussion-questions-that-actually-spark-discussions)
 * [Using Discussion Questions Effectively](https://crlt.umich.edu/using-discussion-questions-effectively)
-
 
 ## Labs
 
@@ -223,13 +230,13 @@ Students retain copyright to work created in the School of Architecture but shou
 
 All grades may be adjusted upward or downward depending on the distribution resulting from a particular assessment. Final grades will be based on the following components, weighted as shown:
 
-| Component                 | Weight (%) |
-|----                       | ----      |
-| In-class participation    | 20        |
-| Perusall reading responses| 25        |
-| Discussion roles          | 25        |
-| Final project             | 30        |
-| **Total**                 | 100       |
+| Component                        | Weight (%) |
+|----------------------------------|------------|
+| In-class participation           | 20         |
+| In-class writing and reflections | 25         |
+| Discussion roles                 | 25         |
+| Final project                    | 30         |
+| **Total**                        | 100        |
 
 Your final unrounded percentage will be translated into a letter grade using the cutoffs below. For example, 93.5% earns an A-.
 

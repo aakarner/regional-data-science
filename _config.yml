@@ -33,8 +33,6 @@ aux_links:
     - 'https://utexas.instructure.com/'
   Panopto:
     - 'https://utexas.hosted.panopto.com/'
-  Perusall:
-    - 'https://app.perusall.com/'
 footer_content:
 
 # Collections for website data
