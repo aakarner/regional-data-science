@@ -33,7 +33,7 @@ In the spring of 2022, I taught a version of this class that focused on Project 
 
 Five years later, I'd like us to take stock to determine where we've made headway, where we've gotten tripped up, and whether we may have actually gone backwards. I want us to think about the extent to which the gap between rider needs and agency actions has shifted over time. And where do we want to head as a region?
 
-We'll start the semester by reading, discussing, and debating different approaches to defining and measuring transportation equity and mobility justice. We'll look into what local agencies have done about the 10 recommendations contained in the original report and use [R and RStudio]({{ '/sources/' | relative_url }}) to quantify how transit system changes undertaken since 2022 have affected riders. We'll write and present [one follow-up report as a class]({{ '/syllabus/' | relative_url }}#final-project).
+We'll start the semester by reading, discussing, and debating different approaches to defining and measuring transportation equity and mobility justice. We'll look into what local agencies have done about the 10 recommendations contained in the original report and use spatial data science techniques to quantify how transit system changes undertaken since 2022 have affected riders. We'll write and present [one follow-up report as a class]({{ '/syllabus/' | relative_url }}#final-project).
 
 You don't need any prior programming experience to take this class. You do need to be willing to experiment and persevere when things get tough. 
 
