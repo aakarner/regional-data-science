@@ -8,5 +8,9 @@ _site/
 node_modules/
 vendor/
 
+# Quarto preview of the course homepage.
+/README.html
+/README_files/
+
 # Instructor materials have their own local Git history.
 /_instructor/
