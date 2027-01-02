@@ -17,13 +17,17 @@ Plan on **6–8 hours a week outside of class**. For our discussions, bring the 
 {: #table-of-contents .fs-5 }
 
 <nav class="calendar-toc" aria-labelledby="table-of-contents">
-{% for module in site.modules %}
-  {% assign parts = module.title | split: '&mdash;' %}
-  <a class="calendar-toc-link" href="#week-{{ forloop.index }}">
-    <span><strong>Week {{ forloop.index }}</strong> {{ parts | first }}</span>
-    <span>{{ parts | last }}</span>
-  </a>
-{% endfor %}
+  <ul class="list-style-none">
+  {% for module in site.modules %}
+    {% assign parts = module.title | split: '&mdash;' %}
+    <li>
+      <a class="calendar-toc-link" href="#week-{{ forloop.index }}">
+        <span><strong>Week {{ forloop.index }}</strong> {{ parts | first }}</span>
+        <span>{{ parts | last }}</span>
+      </a>
+    </li>
+  {% endfor %}
+  </ul>
 </nav>
 
 {% for module in site.modules %}
