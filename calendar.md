@@ -14,5 +14,7 @@ Plan on **6–8 hours a week outside of class**. For our discussions, bring the 
 [See the semester at a glance]({{ '/syllabus/' | relative_url }}#course-outline) · [The four books]({{ '/syllabus/' | relative_url }}#required-links)
 
 {% for module in site.modules %}
+{% assign parts = module.title | split: '&mdash;' %}
+<h1 class="fs-4" id="{{ module.title | slugify }}" style="font-weight: bold; text-decoration: underline;">Week {{ forloop.index }} ({{ parts | first }}) &mdash; {{ parts | last }}</h1>
 {{ module }}
 {% endfor %}

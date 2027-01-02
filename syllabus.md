@@ -30,9 +30,17 @@ This class will meet in person on Thursdays from 2 to 5 p.m. in Sutton Hall 3.12
 
 # Overview
 
-Transportation equity means different things to different people. Over the past 10 years, academic and applied research on the topic has exploded. New terms like transport justice and mobility justice have emerged with different diagnoses of the problem and recommendations for solutions. At their core, these different perspectives all desire similar outcomes--fair transportation systems that connect people to the opportunities they need to lead a meaningful life. But their emphases on process versus outcomes, historical injustice versus future-oriented planning, and the scale of analysis all differ substantially. 
+Transportation equity means different things to different people. Over the past 10 years, academic and applied research on the topic has exploded. New terms like transport justice and mobility justice have emerged with different diagnoses of the problem and recommendations for solutions. At their core, these different perspectives all desire similar outcomes—fair transportation systems that connect people to the opportunities they need to lead a meaningful life. But their emphases on process versus outcomes, historical injustice versus future-oriented planning, and the scale of analysis all differ substantially.
 
-In this course, we will engage with these emerging questions and debates while honing our skills in data science and quantitative reasoning. I've been working in the areas of transportation equity and justice analysis for over 10 years and I have the overwhelming sense that our methods have stagnated, not because of a lack of sophisticated data or methods but because academics and practitioners generally don't use advances in theory to inform their methods and analyses. In our course, we will begin to rectify this problem. 
+I've been working in the areas of transportation equity and justice analysis for over 10 years and I have the overwhelming sense that our methods have stagnated. We have access to some pretty sophisticated data and methods. But academics and practitioners generally don't use advances in theory to inform their analyses. In this course, we'll try to do something about that.
+
+In the spring of 2022, I asked the students in this class to apply some of these ideas to Project Connect, Austin's long-range plan for expanding public transit. *How can we work to ensure a just Project Connect?*
+
+The [*ATX Transit Report*](https://www.dropbox.com/scl/fi/klm520aoqnulc3j35rw17/ATX-Transit-Report-FINAL.pdf?rlkey=3pvpxpwcumpdkb292syortb2j&dl=0#page=16) we wrote that semester tells the story of two riders at North Lamar Transit Center. They'd planned to pick up groceries before a night shift. They waited over an hour to find out their bus wasn't coming. Suppose we used the published schedule to calculate how many jobs they could get to in 45 minutes. What, if anything, would we have learned about the problem they were having?
+
+Five years later, I'd like us to go back and see what became of the ten recommendations we made in that report. Are riders' needs and agency practices better aligned than they were in 2022 or are they further apart? And what, if anything, did we get wrong the first time around?
+
+We'll settle on a question as a class, do some analysis of our own in R, and write a [joint report](#final-project). When we're done, I'd like you to be able to point to a passage in one of the [four books](#required-links) we read and show me how it changed what you measured, how you measured it, or what you made of the results.
 
 The course will operate as an applied research seminar, blending in-class discussion, written reflections, policy analysis, GIS lab work, and guest speakers. I do not plan to offer traditional lectures very much, although I will elaborate on key concepts during our discussion time.
 
@@ -329,9 +337,9 @@ The following recommendations regarding emergency evacuation are from the [Offic
 
 Select a topic below to see that week's readings and activities on the [course calendar]({{ '/calendar/' | relative_url }}).
 
-| Thursday | Topic |
-|:---------|:------|
+| Week | Thursday | Topic |
+|:-----|:---------|:------|
 {% for module in site.modules -%}
 {% assign parts = module.title | split: '&mdash;' -%}
-| {{ parts | first }} | [{{ parts | last }}]({{ '/calendar/' | relative_url }}#{{ module.title | slugify }}) |
+| {{ forloop.index }} | {{ parts | first }} | [{{ parts | last }}]({{ '/calendar/' | relative_url }}#{{ module.title | slugify }}) |
 {% endfor %}
